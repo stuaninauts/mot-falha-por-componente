@@ -1,0 +1,243 @@
+scope,legacy_id,legacy_name,eu_subsystem_id,eu_subsystem_name,grade,candidates,note
+node,5696,Body condition,20342,Body,provavel,,arestas e projeções -> Body; corrosão a 30 cm das fixações tem regra por folha
+rfr,8459,or chassis has an unsatisfactory modification,20311,Integral vehicle structure,ambiguo,20312;21011,a UE grava o mesmo texto em Chassis / Integral / Cabs conforme a construção do veículo
+rfr,8460,or chassis has excessive corrosion,20311,Integral vehicle structure,ambiguo,20312;21011,idem 8459
+rfr,8461,or chassis is damaged,20311,Integral vehicle structure,ambiguo,20312;21011,idem 8459
+rfr,8462,or chassis is cracked,20311,Integral vehicle structure,ambiguo,20312;21011,idem 8459
+rfr,8463,or chassis has an inadequate repair,20311,Integral vehicle structure,ambiguo,20312;21011,idem 8459
+node,5695,Body security,20342,Body,provavel,,UE: Body > Body condition 'insecure'
+node,5697,Doors,20352,Doors,exato,,
+node,524,Engine mountings,20341,Engine mounting,exato,,
+node,5720,Load security,20345,Load security,exato,,
+node,5722,Bootlid,21007,Boot lid,provavel,,a UE tem subsistema próprio para a tampa do porta-malas
+node,5715,Seats,20357,Seats,exato,,
+node,5727,Spare wheel,20323,Spare wheel,exato,,
+node,2781,Speedometer,20380,Speedometer,exato,,muda de seção (Body -> Speedometer and speed limiter)
+node,5691,Vehicle structure,20311,Integral vehicle structure,ambiguo,20312;21011,
+node,5692,Chassis,20311,Integral vehicle structure,ambiguo,20312;21011,o nó legado 'Chassis' guarda as folhas genéricas de estrutura de qualquer construção; a UE separa por construção
+rfr,4412,chassis main member fractured,20312,Chassis,exato,,
+rfr,4413,chassis main member corroded,20312,Chassis,exato,,
+rfr,4414,chassis main member cracked,20312,Chassis,exato,,
+rfr,4415,chassis main member deformed,20312,Chassis,exato,,
+rfr,4416,chassis cross member fractured,20312,Chassis,exato,,
+rfr,4417,chassis cross member corroded,20312,Chassis,exato,,
+rfr,4418,chassis cross member cracked,20312,Chassis,exato,,
+rfr,4419,chassis cross member deformed,20312,Chassis,exato,,
+rfr,4420,chassis flitch plates insecure,20312,Chassis,exato,,
+rfr,4421,chassis has loose or insecure fastenings,20312,Chassis,exato,,
+rfr,4422,chassis weld breaking away,20312,Chassis,exato,,
+node,2693,Integral,20311,Integral vehicle structure,exato,,
+node,2694,Sub-frames,20311,Integral vehicle structure,provavel,20274,UE: Integral vehicle structure > Sub-frame; também existe Suspension > Sub-frames
+node,5525,Abs,20446,ABS / EBS / ESC,exato,,
+node,533,Electronic stability system,20446,ABS / EBS / ESC,exato,,
+node,2560,Additional braking devices,20055,Other components and prescribed areas,exato,,UE: Other components and prescribed areas > Additional braking device
+node,5500,Air and vacuum systems,20007,Air and vacuum systems,exato,,
+node,5509,Cylinders/actuators,20050,Brake actuators (including spring brakes or hydraulic cylinders),exato,,
+node,5506,Hoses,20034,Flexible brake hoses,exato,,
+node,5505,Pipes,20033,Rigid brake pipes,exato,,
+node,5511,Pump/compressors,20007,Air and vacuum systems,provavel,,
+node,5507,Reservoirs,20024,Pressure storage reservoirs,exato,,
+node,5508,Servos,20007,Air and vacuum systems,exato,,UE: Air and vacuum systems > Servos
+node,5510,Valves,20007,Air and vacuum systems,provavel,20054,UE: Air and vacuum systems > Valves
+node,5501,Warning,20013,Low pressure warning,provavel,,
+node,5575,Brake performance,20445,Brake performance,exato,,inclui 'not tested' (a UE também o põe em Brake performance)
+node,5465,Full power hydraulic systems,20024,Pressure storage reservoirs,ambiguo,20013;20027,
+node,5466,Warning,20013,Low pressure warning,exato,,UE: Low pressure warning > Full power hydraulic systems
+node,5435,Hand operated control valves,20016,Hand operated control valves,exato,,
+node,5535,Hub components,20444,Mechanical brake components,exato,,
+node,5540,Brake back plates,20444,Mechanical brake components,provavel,20050,UE: back plate insecure fica em Brake discs and drums > Brake drums
+node,5541,Brake calipers,20050,Brake actuators (including spring brakes or hydraulic cylinders),exato,,UE: Brake actuators > Hydraulic brake callipers
+rfr,8327,has restricted free movement,20050,Brake actuators (including spring brakes or hydraulic cylinders),ambiguo,20444;20445,pinça presa: a UE não tem "restricted movement" em Brake actuators; pode ir para Mechanical brake components ou Brake performance
+node,5542,Wheel cylinder,20050,Brake actuators (including spring brakes or hydraulic cylinders),exato,,UE: Brake actuators > Hydraulic brake cylinder
+rfr,8333,has restricted free movement,20050,Brake actuators (including spring brakes or hydraulic cylinders),ambiguo,20444;20445,idem 8327
+node,5470,Hydraulic systems,20027,Hydraulic systems,exato,,
+node,517,Brake fluid warning lamp,20027,Hydraulic systems,exato,,UE: Hydraulic systems > Brake fluid 'warning lamp'
+node,2479,Cylinders,20050,Brake actuators (including spring brakes or hydraulic cylinders),provavel,20027,cilindros hidráulicos genéricos; a UE os põe em Brake actuators
+node,5475,Hoses,20034,Flexible brake hoses,exato,,
+node,5476,Master cylinder,20027,Hydraulic systems,exato,,
+node,5474,Pipes,20033,Rigid brake pipes,exato,,
+node,5480,Pump,20027,Hydraulic systems,provavel,,
+node,5477,Reservoirs,20027,Hydraulic systems,exato,,
+node,5478,Servos,20027,Hydraulic systems,exato,,
+node,5481,Valves,20054,Load sensing valves,exato,,as folhas 'valve ...' genéricas têm regra própria
+rfr,4626,valve retaining device insecure,20054,Load sensing valves,ambiguo,20027,válvula genérica: Load sensing valves ou Hydraulic systems > Valves
+rfr,4627,valve locking device missing,20054,Load sensing valves,ambiguo,20027,idem 4626
+rfr,5011,valve inappropriately repaired,20054,Load sensing valves,ambiguo,20027,idem 4626
+rfr,5012,valve modified and seriously weakened,20054,Load sensing valves,ambiguo,20027,idem 4626
+rfr,6502,valve retaining device missing,20054,Load sensing valves,ambiguo,20027,idem 4626
+rfr,7161,valve locking device insecure,20054,Load sensing valves,ambiguo,20027,idem 4626
+rfr,8202,valve has an excessive discharge of oil,20054,Load sensing valves,ambiguo,20027,idem 4626
+rfr,8203,valve insecurely mounted,20054,Load sensing valves,ambiguo,20027,idem 4626
+rfr,8204,valve damaged,20054,Load sensing valves,ambiguo,20027,idem 4626
+rfr,8205,valve corroded and excessively weakened,20054,Load sensing valves,ambiguo,20027,idem 4626
+rfr,8710,valve leaking,20054,Load sensing valves,ambiguo,20027,idem 4626
+node,5482,Leaks,20027,Hydraulic systems,ambiguo,20033;20034;20050,vazamento genérico do circuito; a UE registra o vazamento no componente
+node,5472,Operation,20027,Hydraulic systems,ambiguo,20004;20007,"pedal esponjoso / descendo; a UE não tem o código 'spongy'"
+node,5543,Locking devices,22005,Locking devices,exato,,
+node,5454,Mechanical components,20444,Mechanical brake components,exato,,
+node,5431,Parking brake,20021,Parking brake control,exato,,
+node,5565,Prescribed areas,20055,Other components and prescribed areas,exato,,
+node,5550,Restricted movement,20444,Mechanical brake components,provavel,,UE: 'has restricted free movement' só em Brake cables rods levers and linkages
+node,5445,Service brake control components,20004,Service brake pedal or hand lever,exato,,
+node,5449,Pedal linkage,20004,Service brake pedal or hand lever,ambiguo,20444,articulação do pedal: pedal ou Brake cables rods levers and linkages
+rfr,8033,creeps down while the pedal is held under pressure,20004,Service brake pedal or hand lever,ambiguo,20027;20007,função hidráulica/servo lida no pedal; sem código equivalente na UE
+rfr,8034,spongy,20004,Service brake pedal or hand lever,ambiguo,20027;20007,idem 8033
+rfr,8035,has no servo assistance,20004,Service brake pedal or hand lever,ambiguo,20027;20007,idem 8033
+rfr,8036,reservoir fluid level decreases,20004,Service brake pedal or hand lever,ambiguo,20027;20007,idem 8033
+rfr,8037,feels spongy with the vacuum fully depleted,20004,Service brake pedal or hand lever,ambiguo,20027;20007,idem 8033
+rfr,8038,creeps with the vacuum fully depleted,20004,Service brake pedal or hand lever,ambiguo,20027;20007,idem 8033
+rfr,8039,creeps down under servo assistance,20004,Service brake pedal or hand lever,ambiguo,20027;20007,idem 8033
+rfr,8042,does not operate a brake fitted to each wheel,20004,Service brake pedal or hand lever,ambiguo,20027;20445,idem 8033
+node,5721,Bonnet,20149,Bonnet,exato,,
+node,1006,Indirect vision devices,20153,View to rear,exato,,
+node,5754,Mirrors,20153,View to rear,exato,,
+node,5753,Washers,20157,Washers,exato,,
+node,5751,Windscreen,20150,Condition of glass,provavel,20148,dano no para-brisa -> Condition of glass; adesivo/obstrução tem regra por folha
+rfr,8524,has a sticker or other obstruction encroaching by more than 10mm,20148,Driver's view,provavel,20150,UE: Driver's view 'obstruction'
+rfr,8527,has a sticker or other obstruction encroaching into the swept area,20148,Driver's view,provavel,20150,idem 8524
+node,5752,Wipers,20156,Wipers,exato,,
+node,5782,Speed limiter,20381,Speed limiter,exato,,substitui a regra da seção 5780
+node,5783,Speed limiter plate,20381,Speed limiter,exato,,UE: Speed limiter > Speed limiter plate
+node,5739,Compression ignition,20389,Exhaust emissions,exato,,
+node,10152,Emissions not tested,20389,Exhaust emissions,exato,,
+node,5731,Exhaust system,20315,Exhaust system,exato,,muda de seção (Exhaust -> Body chassis structure); ruído do silencioso fica em Exhaust system na UE
+rfr,971,particulate filter missing,20389,Exhaust emissions,exato,,UE: Emission control equipment > Particulate filter
+rfr,1565,catalytic converter missing,20389,Exhaust emissions,exato,,UE: Emission control equipment > Catalytic converter
+node,5748,Fuel system,20316,Fuel system,exato,,muda de seção (Exhaust -> Body chassis structure)
+node,5733,Spark ignition,20389,Exhaust emissions,exato,,
+node,5801,Brake performance,20445,Brake performance,provavel,,'not tested': a UE o põe em Brake performance > Brake performance not tested
+node,5802,Emissions,20389,Exhaust emissions,provavel,,idem: Exhaust emissions > Emissions not tested
+node,537,Emissions - Compression Ignition,20389,Exhaust emissions,provavel,,idem
+node,536,Emissions - Spark Ignition,20389,Exhaust emissions,provavel,,idem
+node,5803,Headlamp aim,20174,Headlamp aim,provavel,,idem: Headlamp aim > Headlamp aim not tested
+node,5804,Other components,,,sem_correspondente,,'Any Item Not Tested' genérico; a UE não tem código equivalente
+node,511,Battery,20447,Electrical equipment,exato,,UE: Electrical equipment > Battery(ies)
+node,5039,Direction indicators,20186,Direction indicators,exato,,
+node,5044,Tell tales,20210,Mandatory tell-tales,exato,,UE: Mandatory tell-tales > Direction indicator tell-tale
+node,5061,Tell tales,20210,Mandatory tell-tales,exato,,idem
+node,512,Electrical wiring,20447,Electrical equipment,exato,,
+node,5066,Hazard warning,20195,Hazard warning,exato,,
+node,5069,Tell tale,20210,Mandatory tell-tales,exato,,UE: Mandatory tell-tales > Hazard warning tell-tale
+node,5073,Headlamp aim,20174,Headlamp aim,exato,,
+node,5074,Headlamp aim (old),20174,Headlamp aim,exato,,
+node,10153,Headlamp aim not tested,20174,Headlamp aim,exato,,
+node,5019,Headlamps,20159,Headlamps,exato,,
+node,1002,Main beam 'tell-tale',20210,Mandatory tell-tales,exato,,UE: Mandatory tell-tales > Main beam tell-tale
+node,510,Main beam 'tell-tale',20210,Mandatory tell-tales,exato,,idem
+node,5085,Horn,20447,Electrical equipment,exato,,UE: Electrical equipment > Horn
+node,5001,Position lamps,20177,Position lamps,exato,,
+node,5010,Rear fog lamp,20198,Front and rear fog lamps,exato,,
+node,5012,Tell tale,20210,Mandatory tell-tales,exato,,UE: Mandatory tell-tales > Rear fog lamp tell-tale
+node,5035,Rear reflectors,20209,Rear reflectors,exato,,
+node,5009,Registration plate lamp,20208,Registration plate lamp(s),exato,,
+node,5030,Stop lamp,20185,Stop lamp,exato,,
+node,513,Trailer electrical socket,20447,Electrical equipment,exato,,
+node,9145,Body and structure,20362,Trikes and quads,provavel,20342,
+node,9146,Other components,20342,Body,provavel,20362,
+node,9243,Tricycle and quadricycle footrests,20362,Trikes and quads,exato,,
+node,9120,Braking systems and requirements,20444,Mechanical brake components,ambiguo,20004;20445,
+node,9130,Abs,20446,ABS / EBS / ESC,exato,,
+node,9123,Brake controls,20004,Service brake pedal or hand lever,provavel,20021,
+node,1007,Handlebar lever retaining and locking devices,22005,Locking devices,provavel,,
+node,9126,Other braking components,20055,Other components and prescribed areas,provavel,,
+node,9127,Performance,20445,Brake performance,exato,,
+node,9160,Driver's view of the road,20148,Driver's view,provavel,20150,
+node,9150,Emissions,20389,Exhaust emissions,exato,,
+node,9151,Fuel system,20316,Fuel system,exato,,
+node,9010,Lighting requirements,20177,Position lamps,ambiguo,20159;20186;20185,
+node,9050,Motorbicycle derived steering and suspension,20141,Motorcycle derived steering systems,provavel,20278,
+node,9090,Motorbicycle front wheel,20227,Condition,provavel,20228,Road Wheels > Condition
+node,9091,Motorbicycle front wheel bearings,20224,Wheel bearings,provavel,,
+node,9086,Other suspension types,20278,Other suspension component,provavel,,
+node,9087,Other steering types,20107,Steering gear,provavel,20112,
+node,9140,Seat belts,20367,Seat belts,exato,,
+node,9135,Tyres,20232,Condition,provavel,20231;20233,Tyres > Condition
+node,10000,Non-component advisories,10000,Non-component advisories,exato,,regra de seção permitida: identidade — mesmo grupo e mesmo código nas duas eras; fora dos subsistemas nas duas
+rfr,10009,Oil leak,20417,Fluid leaks,provavel,,código só da era legada (2006-2018); na UE o aviso de óleo vai para Fluid leaks
+rfr,10011,Bumper insecure,20322,Bumpers,provavel,,código só da era legada
+rfr,10014,Propshaft universal joint worn,20327,Transmission,provavel,,código só da era legada; UE: Transmission > Prop shafts
+rfr,10015,Play in propshaft centre bearing,20327,Transmission,provavel,,idem
+rfr,10016,Propshaft flange bolt(s) loose/missing,20327,Transmission,provavel,,idem
+rfr,10026,Windscreen appears to be excessively tinted,20150,Condition of glass,provavel,,código só da era legada; UE: Condition of glass 'excessively tinted'
+node,5786,Registration plate,20001,Registration plates,exato,,
+node,5787,Vehicle Identification Number,20002,Vehicle Identification Number,exato,,
+node,5672,Attachment,20228,Attachment,exato,,
+node,5671,Condition,20227,Condition,exato,,
+node,2673,Halfshafts,20327,Transmission,provavel,,UE: Transmission > Halfshafts (muda de seção)
+node,2674,Hubs,20229,Hubs,exato,,
+node,520,Seat belts,20367,Seat belts,exato,,substitui a regra da seção 5680: o ramo SRS (519) tem regra própria
+node,5684,Installation check,20432,Anchorages,ambiguo,20433,
+node,5686,Anchorage's,20432,Anchorages,exato,,
+node,5688,Belt(s)/padding,20433,Belt(s)/padding,exato,,
+node,519,Supplementary restraint systems,20374,Airbags,exato,,
+node,523,SRS Malfunction Indicator Lamp,20377,SRS malfunction indicator lamp,exato,,
+node,521,Seat belt load limiter,20367,Seat belts,exato,,UE: Seat belts > Load limiters
+node,522,Seat belt pre-tensioner,20367,Seat belts,exato,,UE: Seat belts > Pre-tensioners
+node,5165,Locking devices,20112,Steering linkage components,provavel,,UE: Steering linkage components > Locking devices
+node,5152,Power steering,20126,Power steering,exato,,
+node,514,Electronic power steering,20146,Electronic power steering,exato,,
+node,5170,Prescribed areas,20111,Prescribed areas,exato,,
+node,5160,Rear wheel steering,22003,Rear wheel steering,provavel,20112,a UE tem Rear wheel steering como subsistema e também sob Steering linkage components
+node,5103,Steering column,20133,Steering column,exato,,
+node,5105,Steering coupling,20135,Steering coupling,exato,,
+node,1003,Steering lock,20378,Steering lock,exato,,
+node,5104,Steering shaft,20134,Steering shaft,exato,,
+node,5102,Steering wheel,20132,Steering wheel,exato,,
+node,5151,Steering operation,20107,Steering gear,provavel,20112,UE: Steering gear > Operation (rough / tight / fouling)
+rfr,7341,has a road wheel fouling a part of the vehicle,20107,Steering gear,ambiguo,20227;20112,
+rfr,7342,has a tyre fouling a part of the vehicle,20232,Condition,provavel,,UE: Tyres > Condition 'fouling a part of the vehicle'
+rfr,7343,lock to lock check stretches a brake hose,20034,Flexible brake hoses,provavel,,
+rfr,7344,lock to lock check twists a brake hose,20034,Flexible brake hoses,provavel,,
+rfr,7345,lock to lock check exposes a seriously damaged brake hose,20034,Flexible brake hoses,provavel,,
+rfr,7346,lock to lock check stretches a brake pipe,20033,Rigid brake pipes,provavel,,
+rfr,7347,lock to lock check twists a brake pipe,20033,Rigid brake pipes,provavel,,
+rfr,7348,lock to lock check exposes a seriously damaged brake pipe,20033,Rigid brake pipes,provavel,,
+node,5122,Steering system,20112,Steering linkage components,exato,,
+node,5123,Free play,20138,Steering play,exato,,
+node,5126,Steering box,20107,Steering gear,exato,,
+node,5127,Steering rack,20107,Steering gear,exato,,
+node,5132,Steering damper,20112,Steering linkage components,provavel,,não há nó de amortecedor de direção na UE
+node,5255,Air suspension,20282,Air/gas/fluid suspension,exato,,
+node,5222,Fluid suspension,20282,Air/gas/fluid suspension,exato,,
+node,5240,Gas suspension,20282,Air/gas/fluid suspension,exato,,
+node,5350,Anti-roll bars,20268,Anti-roll bars,exato,,
+node,5380,Axles,20219,Axles,exato,,
+node,5280,Bonded suspension,20236,Springs,exato,,UE: Springs > Bonded suspension units
+node,5214,Coil springs,20236,Springs,exato,,UE: Springs > Coil springs
+node,5810,Drive shafts,20327,Transmission,exato,,muda de seção (Suspension -> Body chassis structure > Transmission > Drive shafts)
+node,5412,Drive shafts (old),20327,Transmission,exato,,idem
+node,5411,Front suspension joints,20260,Suspension arms,ambiguo,20256;20264;20219;20278,pivô/coifa sem indicação do braço; a UE separa por componente que carrega a junta
+rfr,7925,has excessive play in a track control arm inner bush,20260,Suspension arms,provavel,,
+rfr,7926,has excessive movement at a wishbone pin or bush,20260,Suspension arms,provavel,,
+rfr,7928,has excessive movement at wishbone bearing,20260,Suspension arms,provavel,,
+rfr,7929,has excessive play in a upper wishbone bearing,20260,Suspension arms,provavel,,
+rfr,7930,has excessive play in a pin or bush of an upper wishbone,20260,Suspension arms,provavel,,
+rfr,7931,has excessive play in a lower wishbone bearing,20260,Suspension arms,provavel,,
+rfr,7932,has excessive play in a pin or bush of a lower wishbone,20260,Suspension arms,provavel,,
+rfr,7927,has excessive movement at a tie bar joint,20264,Suspension rods,provavel,20260,
+rfr,7933,has serious deterioration of the bonding,20256,Macpherson strut,provavel,20278,coxim superior (upper support bearing)
+rfr,7934,has a loose unit in the upper support bearing assembly,20256,Macpherson strut,provavel,20278,idem 7933
+rfr,7935,has an insecurely locked unit in the upper support bearing,20256,Macpherson strut,provavel,20278,idem 7933
+node,5410,Front suspension retaining and locking devices,22004,Locking devices,exato,,
+node,5195,General condition,20278,Other suspension component,ambiguo,20236;20253;20260,folga com batente / suspensão fraca: sem componente identificado
+node,5201,Leaf springs,20236,Springs,exato,,UE: Springs > Leaf springs
+node,5360,Macpherson strut,20256,Macpherson strut,exato,,
+node,5330,Panhard rods,20264,Suspension rods,provavel,,
+node,5423,Prescribed areas,20307,Component mounting prescribed areas,exato,,
+node,5425,Spring mounting,20236,Springs,exato,,UE: Springs > Spring mounting prescribed areas
+node,5426,Subframe mounting,20274,Sub-frames,exato,,UE: Sub-frames > Sub-frame mounting prescribed areas
+node,5310,Radius arms,20260,Suspension arms,provavel,,
+node,5420,Shock absorbers,20253,Shock absorbers,exato,,
+node,5370,Sub-frames,20274,Sub-frames,exato,,
+node,5290,Suspension arms,20260,Suspension arms,exato,,
+node,5320,Tie bars/rods,20264,Suspension rods,provavel,,
+node,5340,Torque/reaction arms,20260,Suspension arms,provavel,20264,
+node,5270,Torsion bars,20236,Springs,exato,,UE: Springs > Torsion bars
+node,5300,Trailing arms,20260,Suspension arms,provavel,,
+node,5395,Wheel bearings,20224,Wheel bearings,exato,,
+node,501,Towbars,20324,Towbar,exato,,"regra de seção permitida: a seção inteira é um só componente (engate); o subsistema UE Towbar tem os mesmos nós, inclusive Vehicle structure; muda de seção (Towbars -> Body chassis structure)"
+node,5652,Condition,20232,Condition,exato,,
+node,5651,Size/type,20231,Size/type,exato,,
+node,5653,Tread depth,20233,Tread depth,exato,,
+node,532,Tyre pressure monitoring system,20234,Tyre pressure monitoring system,exato,,
+node,5654,Valve stem,22001,Valve stem,exato,,

@@ -1,0 +1,6 @@
+escopo,id,make,model,geracao_contem,chave_antiga,chave_nova
+chave,67,CHEVROLET,KALOS,,daewoo t200,daewoo t
+chave,173,KIA,SPORTAGE,,hyundai-kia j3,hyundai-kia j
+chave,155,JAGUAR,E-PACE,,jlr pta,jlr d8
+geracao,88,JAGUAR,XE,X760,jlr d7,jlr d7a
+geracao,87,LAND ROVER,DISCOVERY,Discovery 5,jlr d7,jlr d7u

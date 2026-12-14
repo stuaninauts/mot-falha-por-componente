@@ -1,0 +1,40 @@
+[project]
+name = "tcc"
+version = "0.1.0"
+description = "Confiabilidade veicular por componente: atribuição de falhas e predição de desgaste a partir de dados abertos de inspeção (MOT/DVSA)"
+requires-python = ">=3.11,<3.13"
+dependencies = [
+    # dados
+    "duckdb>=1.1",
+    "polars>=1.0",
+    "pandas>=2.2",
+    "pyarrow>=17",
+    "numpy>=1.26,<3",
+    # estatística / ML
+    "scipy>=1.13",
+    "scikit-learn>=1.5",
+    "statsmodels>=0.14",
+    "lifelines>=0.29",
+    "scikit-survival>=0.23",
+    # visualização
+    "matplotlib>=3.9",
+    "seaborn>=0.13",
+    # notebooks / utilidades
+    "jupyterlab>=4.2",
+    "ipykernel>=6.29",
+    "tqdm>=4.66",
+    "requests>=2.32",
+    "pyyaml>=6.0",
+]
+
+[project.optional-dependencies]
+bayes = ["pymc>=5.16", "arviz>=0.19", "bambi>=0.14"]
+# xgboost < 3.2: a partir da 3.2 as rodas vêm para CUDA 13; com 3.1.x, device="cuda" funciona com CUDA 12.
+boost = ["xgboost>=2.1,<3.2", "lightgbm>=4.5"]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/tcc"]
